@@ -1,0 +1,12 @@
+{
+  "temperature": {
+    "calls": [["postReading","evaluateAlert"],["postReading","validateReading"],["getReadings","listReadings"],["refresh","loadReadings"]],
+    "routes": ["GET /api/readings","POST /api/readings"],
+    "jsx": ["TemperatureDashboard","StatusBadge"],
+    "bindings": ["refresh","submit"]
+  },
+  "todo": {
+    "calls": [["listTasks","findTasks"],["createTask","addTask"]],
+    "routes": ["GET /tasks","POST /tasks"]
+  }
+}

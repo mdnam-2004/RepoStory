@@ -1,0 +1,2 @@
+import {parseBundle} from './shared/portable.mjs';
+self.onmessage=async({data})=>{try{self.postMessage({report:await parseBundle(data.bytes,data.origin)});}catch(e){self.postMessage({error:e.message});}};

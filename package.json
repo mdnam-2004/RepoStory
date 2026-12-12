@@ -1,0 +1,21 @@
+{
+  "name": "repostory-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, evidence-linked source maps and code walkthroughs",
+  "engines": { "node": ">=22.15.0" },
+  "scripts": {
+    "start": "node server/main.mjs",
+    "dev": "node server/main.mjs",
+    "demo": "node scripts/demo.mjs",
+    "lint": "node scripts/quality.mjs lint",
+    "typecheck": "node scripts/quality.mjs types",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "test:e2e": "node tests/e2e.mjs && node tests/static.mjs",
+    "benchmark": "node scripts/bench.mjs"
+  },
+  "devDependencies": {"playwright-core": "file:vendor/playwright-core-1.57.0-offline.tgz"},
+  "dependencies": {"typescript": "file:vendor/typescript-6.0.3.tgz"}
+}
